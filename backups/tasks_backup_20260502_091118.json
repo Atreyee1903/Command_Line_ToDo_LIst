@@ -1,0 +1,29 @@
+[
+  {
+    "id": "3631f380",
+    "title": "Test Task 1",
+    "priority": "high",
+    "status": "completed",
+    "due_date": null,
+    "created_at": "2026-05-02T09:11:18.393348",
+    "completed_at": "2026-05-02T09:11:18.412841"
+  },
+  {
+    "id": "6669792e",
+    "title": "Task with due date",
+    "priority": "normal",
+    "status": "pending",
+    "due_date": "2026-05-03",
+    "created_at": "2026-05-02T09:11:18.404699",
+    "completed_at": null
+  },
+  {
+    "id": "dd5374fd",
+    "title": "Overdue task",
+    "priority": "normal",
+    "status": "completed",
+    "due_date": "2026-05-01",
+    "created_at": "2026-05-02T09:11:18.408031",
+    "completed_at": null
+  }
+]

@@ -1,0 +1,42 @@
+[
+  {
+    "id": 1,
+    "title": "Complete project report",
+    "priority": "high",
+    "status": "completed",
+    "created_at": "2026-05-01T09:15:30.123456",
+    "completed_at": "2026-05-02T14:45:20.654321"
+  },
+  {
+    "id": 2,
+    "title": "Buy groceries",
+    "priority": "normal",
+    "status": "pending",
+    "created_at": "2026-05-02T10:30:45.234567",
+    "completed_at": null
+  },
+  {
+    "id": 3,
+    "title": "Fix bug in login page",
+    "priority": "high",
+    "status": "pending",
+    "created_at": "2026-05-02T11:00:00.345678",
+    "completed_at": null
+  },
+  {
+    "id": 4,
+    "title": "Schedule team meeting",
+    "priority": "normal",
+    "status": "completed",
+    "created_at": "2026-05-02T12:30:15.456789",
+    "completed_at": "2026-05-02T13:45:30.567890"
+  },
+  {
+    "id": 5,
+    "title": "Update documentation",
+    "priority": "low",
+    "status": "pending",
+    "created_at": "2026-05-02T14:00:00.567890",
+    "completed_at": null
+  }
+]
